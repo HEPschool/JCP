@@ -1,8 +1,8 @@
 ---
 layout: event
-event_id: "26-12-RenormalizationGroup"
+event_id: "27-01-RenormalizationGroup"
 title: "Renormalization Group"
-date: 2026-12-26 12:00 +0900
+date: 2027-01-09 12:00 +0900
 location: "Chungnam National University, Daejeon, Korea"
 speaker: "SeongSik Kim"
 address: "Room 115, College of Natural Sciences Building 4 (W11-2), Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Korea"
@@ -23,6 +23,6 @@ hero:
       style: title
     - text: "SeongSik Kim"
       style: subtitle
-    - text: "2026.12.26 (Sat)"
+    - text: "2027.01.09 (Sat)"
       style: text
 ---

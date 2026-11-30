@@ -64,6 +64,31 @@ timetable:
 map_embed: >
   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3212.7521887087823!2d127.3375980119162!3d36.36678097225866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35654b5a03ccdb71%3A0x131d324a82b243ae!2z7J6Q7Jew6rO87ZWZ64yA7ZWZIDTtmLjqtIAoVzExLTIp!5e0!3m2!1sko!2skr!4v1760513072497!5m2!1sko!2skr"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+participants:
+  - name: Seong-Ha Kim
+    affiliation: Chungnam National University
+  - name: Seongsik Kim
+    affiliation: Chungnam National University
+  - name: Chang Hyeon Lee
+    affiliation: Chungnam National University
+  - name: Daeyeong Jeong
+    affiliation: Chungnam National University
+  - name: In Jung Kim
+    affiliation: Chungnam National University
+  - name: Su Hyeok Hwang
+    affiliation: Chungnam National University
+  - name: Ju Hyeong Kang
+    affiliation: Pusan National University
+  - name: Sangjin Mun
+    affiliation: Pusan National University
+  - name: Yoogeun Kim
+    affiliation: Kyungpook National University
+  - name: Beom Su Kim
+    affiliation: Jeonbuk National University
+photos:
+  - "/assets/img/photos/2026_PS_groupphoto.jpg"
+  - "/assets/img/photos/2026_PS_lecture1.jpg"
+  - "/assets/img/photos/2026_PS_lecture2.jpg"
 hero:
   image: "/assets/img/heros/lecture/lecture_default.jpg"
   lines:

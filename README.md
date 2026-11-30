@@ -10,7 +10,8 @@ For upcoming events, past lectures, and presentation materials, visit the [JCP H
 
 ## Guides
 
-- [Lecturer guide](README_Lecturer.md)
-- [Online meeting guide](README_OnlineMeeting.md)
-- [Series guide](README_Series.md)
-- [Webmaster guide](README_WebMaster.md)
+- [Lecturer guide](JCP_HEP_School;_Lecturer_Guide.pdf)
+- [Lecturer guide (webpage)](README_Lecturer.md)
+- [Online meeting guide (webpage)](README_OnlineMeeting.md)
+- [Series guide (webpage)](README_Series.md)
+- [Webmaster guide (webpage)](README_WebMaster.md)

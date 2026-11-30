@@ -39,7 +39,7 @@
   affiliation: "Chungnam National University"
   email: ""
   date: 2026-05-30
-  intro: "The invited lecturer of 'Higgs and Unitarity' on May 30, 2026 and 'Renormalization Group' on Dec 26, 2026."
+  intro: "The invited lecturer of 'Higgs and Unitarity' on May 30, 2026."
   photo: ""
 
 - name: "Ju Hyeong Kang"
@@ -65,11 +65,18 @@
 
 
 
+- name: "SeongSik Kim"
+  affiliation: "Chungnam National University"
+  email: ""
+  date: 2027-01-09
+  intro: "The invited lecturer of 'Renormalization Group' on Jan 9, 2027 and '2027 SM Week: Neutrinos' on July 2, 2027."
+  photo: ""
+
 - name: "Yurang Ko"
   affiliation: "Kyungpook National University"
   email: ""
   date: 2027-02-27
-  intro: "The student lecturer of 'TBA' on Feb 27, 2027 & '2027 SM Week: Electroweak Interactions' on June 30–July 1, 2027."
+  intro: "The student lecturer of 'TBA' on Feb 27, 2027 and '2027 SM Week: Electroweak Interactions' on June 30–July 1, 2027."
   photo: ""
 
 - name: "In Jung Kim"
@@ -105,11 +112,4 @@
   email: ""
   date: 2027-06-30
   intro: "The student lecturer of '2027 SM Week: Anomalies' on June 30, 2027."
-  photo: ""
-
-- name: "SeongSik Kim"
-  affiliation: "Chungnam National University"
-  email: ""
-  date: 2027-07-02
-  intro: "The invited lecturer of '2027 SM Week: Neutrinos' on July 2, 2027."
   photo: ""

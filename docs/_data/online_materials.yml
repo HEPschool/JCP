@@ -99,4 +99,16 @@
   date: 2026-11-17
   file: "/assets/materials/online/2026 Fall - QED Supplementary Material.pdf"
   id: "online_2026Fall_QFT_9_S1"
+
+- title: "Path Integrals I"
+  speaker: "Yurang Ko"
+  date: 2026-12-01
+  file: "/assets/materials/online/2026 Fall - Path Integrals I.pdf"
+  id: "online_2026Fall_QFT_10"
+
+- title: "Path Integrals II"
+  speaker: "Yurang Ko"
+  date: 2026-12-08
+  file: "/assets/materials/online/2026 Fall - Path Integrals II.pdf"
+  id: "online_2026Fall_QFT_11"
   

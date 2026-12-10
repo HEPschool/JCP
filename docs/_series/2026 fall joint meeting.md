@@ -5,7 +5,7 @@ title: "2026 Fall Joint Meeting"
 subtitle: "Joint online study on quantum field theory and group theory"
 period:
   start: "2026-09-01"
-  end: "present"
+  end: "2026-12-08"
 color: "#C98F53"
 hero:
   image: "/assets/img/heros/series/2026_Fall_Joint_Meeting.jpg"

@@ -24,12 +24,12 @@ Lecturer 정보는 docs/_data/lecturers.yml 파일을 수정하여 등록·관�
 ```
 
 date는 강의 날짜로 설정해주시기 바랍니다.  
-photo 등록을 위해서는 docs/assets/img/lecturers 폴더에 사진을 업로드하고, photo: "" 값을 올바르게 수정해주시기 바랍니다.  
+photo 등록을 위해서는 docs/assets/img/lecturers 디렉토리에 사진을 업로드하고, photo: "" 값을 올바르게 수정해주시기 바랍니다.  
 Lecturers 페이지에 게시되는 순서는, 각 년도 안에서 date 순서로 정렬되어 표시됩니다.  
 
 ## Event 등록·관리
 
-Event는 docs/_events 폴더에 .md 파일을 생성·수정하여 등록·관리할 수 있습니다.  
+Event는 docs/_events 디렉토리에 .md 파일을 생성·수정하여 등록·관리할 수 있습니다.  
 .md 파일의 이름은 event 상세 페이지의 주소로 표시됩니다. (예: lecture 01.md 파일의 event 상세 페이지 주소는 https://.../events/lecture-01)  
 관리의 용이성을 위해, 파일 이름은 통일된 규칙으로 작성하는 것을 권장합니다.  
 
@@ -98,14 +98,14 @@ hero: # 상세 페이지 상단에 표시되는 이미지와 문구를 지정합
 ---
 ```
 
-hero 설정을 위해서는 docs/assets/img/heros/lecture 폴더에 사진을 업로드하고, image: "" 값을 올바르게 수정해주시기 바랍니다.  
+hero 설정을 위해서는 docs/assets/img/heros/lecture 디렉토리에 사진을 업로드하고, image: "" 값을 올바르게 수정해주시기 바랍니다.  
 가급적 hero 항목을 완전히 설정해주시고, 적절한 image가 없는 경우 /assets/img/heros/lecture/lecture_default.jpg를 사용해주시기 바랍니다.  
 
 Materials 페이지에 강연 카드를 등록하기 위해서는, event_id를 다른 Event와 중복되지 않는 값으로 입력해주시기 바랍니다.  
 Material 정보에 동일한 event_id를 입력하면 강연 카드의 title이 해당 Event 상세 페이지로 연결되며, Event의 hero image가 카드 상단의 배경으로 자동 표시됩니다.  
 
 하나의 Event에 여러 강연 카드가 연결되는 경우에는 각 강연 정보에 동일한 event_id를 사용할 수 있습니다.  
-docs/_events 폴더에 .md 파일이 생성되면, Schedule 페이지에 일정 등록 및 상세 페이지가 생성됩니다.  
+docs/_events 디렉토리에 .md 파일이 생성되면, Schedule 페이지에 일정 등록 및 상세 페이지가 생성됩니다.  
 
 series에는 연결할 Series의 series_id를 입력합니다.  
 Schedule의 Series 셀을 클릭하면 해당 Series 상세 페이지로 이동하고, 나머지 행 영역을 클릭하면 Event 상세 페이지로 이동합니다.  
@@ -120,9 +120,9 @@ Banner는 hero 항목에 설정된 image와 동일한 image를 사용하며, ima
 
 ## Material 등록·관리
 
-Material은 docs/assets/materials 폴더에 자료 파일을 업로드하고, docs/_data/materials.yml 파일을 수정하여 등록·관리할 수 있습니다.  
+Material은 docs/assets/materials 디렉토리에 자료 파일을 업로드하고, docs/_data/materials.yml 파일을 수정하여 등록·관리할 수 있습니다.  
 
-1. 등록하고자 하는 자료 파일을 docs/assets/materials 폴더에 업로드합니다. (관리의 용이성을 위해, 파일 이름은 통일된 규칙으로 작성하는 것을 권장합니다.)  
+1. 등록하고자 하는 자료 파일을 docs/assets/materials 디렉토리에 업로드합니다. (관리의 용이성을 위해, 파일 이름은 통일된 규칙으로 작성하는 것을 권장합니다.)  
 2. 해당 Event의 .md 파일에 다른 Event와 중복되지 않는 event_id를 입력합니다.  
 3. docs/_data/materials.yml 파일을 열어 강연 정보와 해당 강연의 material 목록을 입력합니다.  
 

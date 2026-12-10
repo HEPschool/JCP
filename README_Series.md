@@ -1,7 +1,7 @@
 # README_Series
 
 Series는 행사들을 각 행사의 성격에 따라 분류하고 각 분류의 목표와 운영 계획을 소개하는 페이지입니다.  
-docs/_series 폴더에 .md 파일을 추가하면 Series 카드와 상세 페이지가 생성됩니다.  
+docs/_series 디렉토리에 .md 파일을 추가하면 Series 카드와 상세 페이지가 생성됩니다.  
 
 ## Series 등록
 

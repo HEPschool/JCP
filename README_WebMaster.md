@@ -55,9 +55,18 @@ topic은 안내 문구를 위한 설정값으로, topic이 입력되어 있고 e
 
 ## Poster 등록·관리
 
-Home 화면에 표시되는 Poster는 docs/assets 폴더에 존재하는 이미지 파일 중, 이름이 poster 또는 이와 유사한 파일을 자동으로 색인하여 표시합니다.  
-Poster 등록·관리를 위해서는, 해당 폴더에 존재하는 기존 poster 파일을 수정하거나, 기존 파일 제거 후 신규 파일을 업로드 합니다.  
+Home 화면에 표시되는 Poster는 docs/assets 디렉토리 및 하위 디렉토리에 존재하는 pdf와 이미지 파일 중, 이름이 poster 또는 이와 유사한 파일을 자동으로 색인하여 표시합니다.  
+Poster 등록·관리를 위해서는, 해당 디렉토리 및 하위 디렉토리에 존재하는 기존 poster 파일을 수정하거나, 기존 파일 제거 후 신규 파일을 업로드 합니다.  
+
+pdf 파일은 파일의 첫 페이지를 이미지로 랜더링하여 표시하고, 해당 이미지를 클릭하면 pdf 파일을 새 탭에 엽니다.  
+따라서, pdf 파일의 첫 페이지를 poster 이미지로, 이후 페이지에 해당 행사의 상세 정보를 포함하는 방식으로 활용할 수 있습니다.  
+
+Poster 파일이 여러개 존재하는 경우, 확장자를 우선하여 선택됩니다.  
+pdf 파일이 우선 선택되며, 이미지 확장자들 사이에는 동등한 우선 순위를 갖습니다.
+같은 확장자들 사이에서는 파일 이름이 정확하게 poster인 파일이 우선 순위를 갖습니다.  
 오류 발생 방지를 위해, poster 또는 이와 유사한 이름을 가지는 파일은 하나만 업로드 해두는 것을 권장합니다.  
+
+Poster로 등록 가능한 파일 확장자는 docs/_includes/poster.html 파일의 두 번째 줄에 표시된 확장자들을 참고하세요.  
 
 ## Organizers 등록·관리
 
@@ -181,7 +190,7 @@ docs/_includes/footer.html 파일을 수정하여 표시되는 문구를 설정�
 ## 개별 페이지 설정·관리 (기초)
 
 기본 설정된 페이지는 Home, Upcoming Event, Series, Schedule, Lecturers, Materials, Online Meeting 총 7가지 입니다.  
-Upcoming Event를 제외한 각 페이지들은 docs/ 폴더의 각 .md 파일에서 설정·관리할 수 있습니다. (Home 페이지는 index.md 파일에서 설정·관리)  
+Upcoming Event를 제외한 각 페이지들은 docs/ 디렉토리의 각 .md 파일에서 설정·관리할 수 있습니다. (Home 페이지는 index.md 파일에서 설정·관리)  
 
 Upcoming Event의 경우, 등록된 일정 중 가장 가까운 일정(당일을 포함)의 상세 페이지를 자동으로 표시합니다.  
 기초적인 페이지 설정·관리는 markdown 문법을 따라 파일을 작성·수정하여 할 수 있습니다.  
@@ -190,21 +199,21 @@ Upcoming Event의 경우, 등록된 일정 중 가장 가까운 일정(당일을
 ## Upcoming banner 등록·관리
 
 Upcoming Event 페이지 표시와 동일한 메커니즘으로, Home 페이지에 자동으로 Upcoming banner가 생성됩니다.  
-이 banner는 docs/_events 폴더에 존재하는 해당 event의 .md 파일에 hero image가 설정되어 있어야 정상적으로 표시되며, 동일 이미지를 사용하여 자동으로 banner를 만듭니다.  
+이 banner는 docs/_events 디렉토리에 존재하는 해당 event의 .md 파일에 hero image가 설정되어 있어야 정상적으로 표시되며, 동일 이미지를 사용하여 자동으로 banner를 만듭니다.  
 
 Banner는 기본적으로 최상단에 "Upcoming Event" 문구를 표시하고, event의 .md 파일에서 title, location, date, speaker를 순서대로 읽어들여 표시합니다.  
 Banner에 표시되는 항목들의 세부 설정은 docs/_includes/upcoming.html을 수정하여 변경할 수 있습니다.  
 
 ## 페이지 레이아웃 설정·관리
 
-각 페이지들의 기본 레이아웃은 docs/_layouts 폴더의 default.html, event.html, online.html, series.html 파일에 설정되어 있습니다.  
+각 페이지들의 기본 레이아웃은 docs/_layouts 디렉토리의 default.html, event.html, online.html, series.html 파일에 설정되어 있습니다.  
 모든 페이지들은 default.html의 레이아웃을 따르며, 각 Event, Online Meeting, Series의 상세 페이지는 각각 event.html, online.html, series.html을 추가적으로 따릅니다.  
 필요 시 해당 파일들을 적절히 수정하여 사용하거나, 신규 레이아웃 파일을 추가하여 사용할 수 있습니다.  
 
 ## Series 등록·관리
 
-Series는 docs/_series 폴더의 .md 파일로 관리합니다.  
-Series별 캘린더 자료는 docs/_series/programs 폴더의 .yml 파일로 관리합니다.  
+Series는 docs/_series 디렉토리의 .md 파일로 관리합니다.  
+Series별 캘린더 자료는 docs/_series/programs 디렉토리의 .yml 파일로 관리합니다.  
 등록 형식, 기간 분류, 행사 연결, 캘린더 작성 및 색상 설정은 [Series guide](README_Series.md)를 참고하세요.  
 
 ## 단추 스타일

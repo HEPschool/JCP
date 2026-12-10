@@ -1,29 +1,40 @@
-{%- assign poster_img = '' -%}
-{%- assign exts = 'png,jpg,jpeg,webp,avif,gif,svg' | split: ',' -%}
+{%- assign poster = nil -%}
+{%- assign exts = 'pdf,png,jpg,jpeg,webp,avif,gif,svg' | split: ',' -%}
 
 {%- for ext in exts -%}
   {%- assign exact = '/assets/poster.' | append: ext -%}
   {%- assign hit = site.static_files | where: 'path', exact | first -%}
-  {%- if hit -%}{%- assign poster_img = exact -%}{%- break -%}{%- endif -%}
+  {%- if hit -%}{%- assign poster = hit -%}{%- break -%}{%- endif -%}
 {%- endfor -%}
 
-{%- if poster_img == '' -%}
+{%- unless poster.extname == '.pdf' -%}
   {%- for f in site.static_files -%}
     {%- assign path_lc = f.path | downcase -%}
     {%- assign name_lc = f.name | downcase -%}
     {%- assign ext = f.extname | remove: '.' | downcase -%}
     {%- if path_lc contains '/assets/' and exts contains ext and name_lc contains 'poster' -%}
-      {%- assign poster_img = f.path -%}
-      {%- break -%}
+      {%- if ext == 'pdf' -%}
+        {%- assign poster = f -%}
+        {%- break -%}
+      {%- elsif poster == nil -%}
+        {%- assign poster = f -%}
+      {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
-{%- endif -%}
+{%- endunless -%}
 
-{%- if poster_img != '' -%}
+{%- if poster -%}
+{%- assign poster_ext = poster.extname | downcase -%}
+{%- assign poster_url = poster.path | relative_url | escape -%}
 <section class="section">
   <h2>Poster</h2>
-  <a href="{{ poster_img | relative_url }}" target="_blank" rel="noopener">
-    {% include image.html src=poster_img alt="Workshop poster" class="poster" %}
+  {% if poster_ext == '.pdf' %}
+  <a class="pdf-poster" href="{{ poster_url }}?v={{ site.time | date: '%s%N' }}" target="_blank" rel="noopener" aria-label="Open poster PDF in a new tab">Open poster PDF</a>
+  <script type="module" src="{{ '/assets/js/poster.js' | relative_url }}"></script>
+  {% else %}
+  <a href="{{ poster_url }}" target="_blank" rel="noopener">
+    {% include image.html src=poster.path alt="Poster" class="poster" %}
   </a>
+  {% endif %}
 </section>
 {%- endif -%}

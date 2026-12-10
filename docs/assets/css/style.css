@@ -264,6 +264,8 @@ span.btn[aria-current="page"]{cursor:default;}
 
 /* Poster */
 img.poster{max-width:100%;height:auto;display:block;margin:0 auto;}
+.pdf-poster,.pdf-poster canvas{display:block;}
+.pdf-poster canvas{width:100%;height:auto;}
 
 /* Organizers */
 .organizers{

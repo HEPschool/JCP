@@ -92,7 +92,6 @@ Series 기간은 period.start와 period.end에 입력합니다.
 같은 날짜이면 제목, 그다음 series_id로 정렬합니다.  
 분류는 페이지 방문 시 한국 시간(Asia/Seoul)의 날짜를 기준으로 갱신됩니다.  
 JavaScript가 비활성화되어 있으면 빌드 시점의 분류와 정렬이 표시됩니다.  
-Series 기간은 수동으로 직접 입력 및 관리하며, 마지막 행사 날짜를 자동으로 종료일로 사용하지 않습니다.  
 
 ## 행사 연결과 일정표
 
@@ -220,7 +219,7 @@ color: "#4F46E5"
 Schedule과 Online Meeting의 Series 셀 전체 배경에 해당 색상을 적용합니다.  
 모든 Series 색상에는 왼쪽에서 오른쪽으로 투명해지는 공통 그라데이션을 적용합니다.  
 셀의 왼쪽 40%는 지정 색상을 유지하고, 이후 오른쪽 끝까지 점차 옅어집니다.  
-배경의 기본 불투명도는 15%이며, 글자는 투명하게 만들지 않습니다.  
-농도는 docs/assets/css/style.css의 .series-cell에서 --series-opacity를 조절합니다.  
+배경색의 불투명도는 docs/assets/css/style.css의 .series-cell에서 --series-opacity를 조절합니다.  
+기본 불투명도는 15%이며, 글자에는 영향을 주지 않습니다.  
 color를 생략하거나 빈 값으로 두면 배경색을 적용하지 않습니다.  
 형식이 올바르지 않은 색상도 배경색 없이 표시됩니다.  

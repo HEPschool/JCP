@@ -1,7 +1,8 @@
 {% assign hero = page.hero | default: site.hero %}
 {% assign img = hero.image | default: '' | strip %}
 {% if img != '' %}
-<section class="hero">
+{% assign credit = hero.credit | default: '' | strip %}
+<section class="hero{% if credit != '' %} has-credit{% endif %}">
   <div class="hero-media">
     {% assign hero_alt = hero.alt | default: page.title | default: site.title %}
     {% include image.html src=img alt=hero_alt loading="eager" fetchpriority="high" %}
@@ -31,5 +32,17 @@
       {% endif %}
     </div>
   </div>
+  {% if credit != '' %}
+    {% assign credit_url = hero.credit_url | default: '' | strip %}
+    {% assign license = hero.license | default: '' | strip %}
+    <p class="hero-credit">
+      Image credit:
+      {% if credit_url != '' %}<a href="{{ credit_url | escape }}" target="_blank" rel="noopener">{{ credit | escape }}</a>{% else %}{{ credit | escape }}{% endif %}
+      {% if license != '' %}
+        {% assign license_url = hero.license_url | default: '' | strip %}
+        · {% if license_url != '' %}<a href="{{ license_url | escape }}" target="_blank" rel="noopener">{{ license | escape }}</a>{% else %}{{ license | escape }}{% endif %}
+      {% endif %}
+    </p>
+  {% endif %}
 </section>
 {% endif %}

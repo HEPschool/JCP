@@ -81,6 +81,8 @@ photos:
   - "/assets/img/photos/2025_DM_discussion.jpg"
 hero:
   image: "/assets/img/heros/lecture/2025_DM_The_Bullet_Cluster.jpg"
+  credit: "NASA/CXC/M. Markevitch et al., STScI, Magellan/UArizona/D. Clowe et al., ESO WFI"
+  credit_url: "https://science.nasa.gov/asset/hubble/visible-light-and-x-ray-composite-image-of-galaxy-cluster-1e-0657-556/"
   lines:
     - text: "Introduction to Dark Matter"
       style: title

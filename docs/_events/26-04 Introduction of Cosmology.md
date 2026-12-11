@@ -67,6 +67,8 @@ photos:
   - "/assets/img/photos/2026_Cosmology_groupphoto.jpg"
 hero:
   image: "/assets/img/heros/lecture/2026_Cosmology_Universe.jpg"
+  credit: "NASA/WMAP Science Team"
+  credit_url: "https://wayback.archive-it.org/21834/20250903021737/https://map.gsfc.nasa.gov/media/060915/index.html"
   lines:
     - text: "Introduction of Cosmology"
       style: title

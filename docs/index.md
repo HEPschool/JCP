@@ -3,7 +3,9 @@ layout: default
 permalink: /
 title: Home
 hero:
-  image: "/assets/img/heros/home_gargantua.jpg"
+  image: "/assets/img/heros/eso0932a.jpg"
+  credit: "ESO/S. Brunier"
+  credit_url: "https://www.eso.org/public/images/eso0932a/"
   lines:
     - text: "Since August 22, 2025"
       style: overline

@@ -99,6 +99,8 @@ photos:
   - "/assets/img/photos/2026_AstroNSN_lecture2.jpg"
 hero:
   image: "/assets/img/heros/lecture/2026_AstroNSN_SN1987A.jpg"
+  credit: "ESO/L. Calçada"
+  credit_url: "https://www.eso.org/public/images/eso1032a/"
   lines:
     - text: "Introduction to Astrophysics and Supernova Phenomenology"
       style: title

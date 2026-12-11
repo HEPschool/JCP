@@ -46,6 +46,10 @@ photos: # Optional: 사진이 없다면 이 항목 전체를 삭제합니다.
   - "assets/img/photos/photo1.jpg"
 hero: # Optional: 상세 페이지 상단에 표시되는 이미지와 문구
   image: "/assets/img/heros/online/online_default.jpg"
+  credit: "Hero source" # Optional: hero image의 출처를 표기합니다.
+  credit_url: "https://hepschool.github.io/JCP/" # Optional: hero image 출처의 url을 입력합니다.
+  license: "CC BY 4.0" # Optional: hero image에 적용되는 라이선스를 표기합니다.
+  license_url: "https://creativecommons.org/licenses/by/4.0/" # Optional: hero image에 적용되는 라이선스 url을 입력합니다.
   lines:
     - text: "YOUR TITLE"
       style: title
@@ -69,6 +73,7 @@ Online Meeting 일정은 Home의 Upcoming Event banner와 상단의 Upcoming Eve
 
 hero 설정을 위해서는 docs/assets/img/heros/online 디렉토리에 사진을 업로드하고, image: "" 값을 올바르게 수정해주시기 바랍니다.  
 가급적 hero 항목을 완전히 설정해주시고, 적절한 image가 없는 경우 /assets/img/heros/online/online_default.jpg를 사용해주시기 바랍니다.  
+사용한 hero image의 출처 및 라이선스는 credit, credit_url, license, license_url 항목들을 입력하여 표시할 수 있습니다.  
 
 ## Online Meeting Recording 등록·관리
 

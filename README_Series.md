@@ -84,7 +84,7 @@ Series 기간은 period.start와 period.end에 입력합니다.
 종료일이 없는 Series도 시작일이 미래이면 Upcoming Series로 분류됩니다.  
 
 | 구분 | 조건 | 정렬 |
-|---|---|---|
+| --- | --- | --- |
 | Ongoing Series | 시작일이 오늘 이전 또는 당일이며, 종료일이 없거나 오늘 이후 또는 당일 | 시작일 오름차순 |
 | Upcoming Series | 시작일이 오늘보다 미래 | 시작일 오름차순 |
 | Past Series | 종료일이 오늘보다 과거 | 종료일 내림차순 |

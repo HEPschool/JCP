@@ -7,7 +7,13 @@ README_WebMaster에서는 홈페이지 전반의 관리, Survey 등록·관리, 
 등록·관리 과정에서 입력한 값들은 홈페이지 및 repository에 표시됩니다.  
 입력된 값들은 홈페이지 및 repository 주소를 아는 모든 사용자들에 의해 열람/다운로드가 가능합니다.  
 민감한 정보/자료 등록 및 업로드 시 주의해주시기 바랍니다.  
-등록·관리에 앞서, 관리자에게 repository 편집 권한을 요청하시기 바랍니다.
+등록·관리에 앞서, 관리자에게 repository 편집 권한을 요청하시기 바랍니다.  
+
+## README 관리
+
+홈페이지 관리 과정에서 새로운 기능 추가 등이 있는 경우, 기존 README 파일 또는 신규 README 파일을 생성하여 해당 기능 및 사용 방법에 대한 정보를 남겨주시기 바랍니다.  
+Event page에 관한 설명은 [README_Lecturer.md](README_Lecturer.md), Online Meeting page에 관한 설명은 [README_OnlineMeeting.md](README_OnlineMeeting.md), Series에 관한 설명은 [README_Series.md](README_Series.md)에 정리되어 있습니다.  
+신규 README 파일을 생성하는 경우, README.md 파일에 해당 파일의 경로를 추가하여 repository의 README에 해당 파일이 표시되도록 관리합니다.  
 
 ## Survey 등록·관리
 

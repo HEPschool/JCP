@@ -44,13 +44,10 @@ timetable:
     title: "Applications to Statistical Mechanics"
     speaker: "SeongSik Kim"
     material_id: 
-  - time: "18:45 - 19:00"
-    title: "Q & A"
-    speaker: "SeongSik Kim"
-  - time: "19:00 - 21:00"
+  - time: "18:45 - 20:00"
     title: "Banquet"
     speaker: ""
-  - time: "21:00 - 22:00"
+  - time: "20:00 - 21:00"
     title: "Discussion"
     speaker: ""
 map_embed: >

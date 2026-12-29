@@ -104,6 +104,7 @@ Home 화면에 표시되는 Host는 docs/_data/hosts.yml 파일을 수정하여 
 ```yml
 - name: "host name"
   logo: "/assets/img/hosts/host_logo.png"
+  url: "https://host.webpage.com"
 ```
 
 Host를 등록하는 경우, docs/index.md 파일 내에 원하는 위치에 {% include hosts.html %} 를 추가하시기 바랍니다.  
@@ -112,6 +113,10 @@ logo: "" 항목에 로고 이미지가 등록되어 있다면, 해당 로고 이
 로고 이미지가 등록되어 있지 않다면, name: "" 항목의 이름이 표시됩니다.  
 표시되는 순서는 로고 이미지가 등록된 Host -> 로고 이미지가 등록되지 않은 Host이며, 로고 이미지는 한 줄로 나열하고, Host 이름은 한 줄에 하나씩 표시됩니다.  
 로고 이미지 및 Host 이름 안에서의 순서는 docs/_data/hosts.yml 파일에 입력된 순서를 따릅니다.  
+
+url: "" 항목에 Host의 웹 페이지 url을 등록할 수 있습니다.  
+url이 등록된 경우, 로고 이미지 또는 Host 이름을 클릭하여 해당 url을 새 탭에 엽니다.  
+url이 없는 경우, url: "" 항목을 완전하게 삭제하여 의도하지 않은 페이지로 연결되지 않도록 합니다.  
 
 표시 방식의 세부 설정은 docs/_includes/hosts.html 파일을 수정하여 조정할 수 있습니다.  
 
